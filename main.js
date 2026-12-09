@@ -6,7 +6,7 @@
  * "turn it on"; anything else gets "I don't have information about that yet".
  * No network, no model: retrieval over `context.help.topics()`.
  *
- * Design: docs/superpowers/specs/2026-10-02-nib-plugin-design.md (monorepo).
+ * Design: 2026-10-02-nib-plugin-design.md (internal, not published) (monorepo).
  * The engine below is pure (no DOM) and exported for self-check.mjs.
  */
 
@@ -449,6 +449,10 @@ export const NIB_CSS = `
 .nib-face{display:block;image-rendering:pixelated}
 .nib-bubble{max-width:240px;padding:8px 10px;border:1px solid var(--notible-border);border-radius:10px;background:var(--notible-surface);font-size:12px}
 .nib-panel{width:min(320px,40vw);max-height:min(400px,60vh);display:grid;grid-template-rows:auto minmax(0,1fr) auto;border:1px solid var(--notible-border);border-radius:10px;background:var(--notible-surface)}
+.core-sidebar .core-corner .nib{position:relative;min-block-size:72px}
+.core-sidebar .core-corner .nib-panel,.core-sidebar .core-corner .nib-bubble{position:absolute;inset-inline-start:0;box-sizing:border-box;z-index:5}
+.core-sidebar .core-corner .nib-panel{inset-block-end:0;width:100%;max-height:min(400px,60dvh)}
+.core-sidebar .core-corner .nib-bubble{inset-block-end:100%;max-width:100%;margin:0 0 4px;pointer-events:none}
 .nib-head{display:flex;align-items:center;gap:8px;padding:4px 6px 4px 8px;border-bottom:1px solid var(--notible-border);height:36px}
 .nib-head .nib-mini{width:24px;height:24px}
 .nib-head strong{flex:1}
@@ -474,7 +478,9 @@ export const NIB_CSS = `
 `;
 
 const RESERVED_NAME = /notible/iu;
-const STARTERS = ["How do I link notes?", "Keyboard shortcuts", "How do I restore a deleted note?"];
+// I18N (Hive #28): marks the starter questions for scripts/plugin-locale-check.mjs; shown through t().
+const tr = (key) => key;
+const STARTERS = [tr("How do I link notes?"), tr("Keyboard shortcuts"), tr("How do I restore a deleted note?")];
 
 function node(tag, className, text) {
   const element = document.createElement(tag);
@@ -487,7 +493,7 @@ export default {
   manifest: {
     id: "notible.nib",
     name: "Nib",
-    version: "0.2.2",
+    version: "0.2.4",
     apiVersion: "1.22",
     permissions: ["workspace.ui"],
   },

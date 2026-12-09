@@ -1,6 +1,7 @@
 # Nib
 
-A little pixel-art fella in the bottom-left corner of Notible. Click him (or press
+A little pixel-art fella at the bottom of Notible's sidebar (since Notible 0.98 he
+sits in the sidebar footer, above Help and Settings). Click him (or press
 **Ctrl+Shift+H**, even while typing in a note) and ask how something works.
 
 Nib answers only from what your copy of Notible has: its Help pages and the guides
@@ -20,4 +21,4 @@ Corner helper**.
 | `self-check.mjs` | `node self-check.mjs` — engine fixtures, hostile plugins, cleaning, limits, i18n, DOM safety, manifest. |
 | `fixtures/` | Frozen Help topics; `freeze-topics.mjs` rebuilds them from the Notible monorepo. |
 
-Design: `docs/superpowers/specs/2026-10-02-nib-plugin-design.md` in the Notible repository.
+Design: `2026-10-02-nib-plugin-design.md` (internal, not published) in the Notible repository.

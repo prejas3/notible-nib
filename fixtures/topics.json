@@ -4,23 +4,23 @@
   "title": "Commands and shortcuts",
   "source": "core",
   "state": "enabled",
-  "summary": "| Entry | Creates |\r\n|---|---|\r\n| New note | A note |\r\n| Workspace | A workspace — a dashboard over several projects |\r\n| Folder | A plain container |\r\n| Whiteboard | A canvas |\r\n| Project | A project with task tabs |\r\n| Task, Issue | A work item |",
+  "summary": "| Entry | Creates |\r\n|---|---|\r\n| New note | A note |\r\n| Workspace | A workspace — a dashboard over several projects |\r\n| Folder | A place to keep things together |\r\n| Whiteboard | A canvas |\r\n| Project | A project with task tabs |\r\n| Task, Issue | A work item |",
   "keywords": "commands shortcuts keyboard hotkeys plus menu slash menu ctrl f1 keys",
   "sections": [
    {
     "heading": "The + menu",
     "slug": "the-menu",
-    "text": "| Entry | Creates |\n|---|---|\n| New note | A note |\n| Workspace | A workspace — a dashboard over several projects |\n| Folder | A plain container |\n| Whiteboard | A canvas |\n| Project | A project with task tabs |\n| Task, Issue | A work item |\n\nPlugins you turn on can add entries, such as **Manuscript** from Typewriter. The same entries are at the top of a row's right-click menu, to create something directly inside that container."
+    "text": "| Entry | Creates |\n|---|---|\n| New note | A note |\n| Workspace | A workspace — a dashboard over several projects |\n| Folder | A place to keep things together |\n| Whiteboard | A canvas |\n| Project | A project with task tabs |\n| Task, Issue | A work item |\n\nPlugins you turn on can add entries, such as **Manuscript** from Typewriter. The same entries are under **New inside…** in a row's right-click menu, to create something directly inside that folder, project or workspace."
    },
    {
     "heading": "The / menu",
     "slug": "the-menu-2",
-    "text": "Inside a note, **/** inserts blocks — see [Writing notes](help:writing-notes#blocks-from-the-menu). It also lists **Create project**, **Create task**, **Create issue** and **Create whiteboard**, which create a new item without leaving the keyboard."
+    "text": "Inside a note, `/` inserts blocks — see [Writing notes](help:writing-notes#blocks-from-the-menu). It also lists **Create project**, **Create task**, **Create issue** and **Create whiteboard**, which create a new item without leaving the keyboard."
    },
    {
     "heading": "Keyboard shortcuts",
     "slug": "keyboard-shortcuts",
-    "text": "| Keys | Does |\n|---|---|\n| Ctrl+N | New note |\n| Alt+Space | Search |\n| F1 | Help |\n| Ctrl+, | Settings |\n| Ctrl+Z / Ctrl+Y | Undo / redo |\n| Ctrl+Alt+F | Add a footnote |\n| [[ | Link to another note |\n| Ctrl+click | Open a link |\n| Alt+← | Back to the previous note |\n| / | Insert a block |\n\nPlugins can add their own shortcuts. See and change them in **Settings → Hotkeys**."
+    "text": "| Keys | Does |\n|---|---|\n| `Ctrl+N` | New note |\n| `Ctrl+K` or `Alt+Space` | Search |\n| `F1` | Help |\n| `Ctrl+,` | Settings |\n| `Ctrl+Z` / `Ctrl+Y` | Undo / redo |\n| `Ctrl+Alt+F` | Add a footnote |\n| `[[` | Link to another note |\n| `Ctrl+click` | Open a link |\n| `Alt+←` | Back to the previous note |\n| `/` | Insert a block |\n| `Ctrl+=` / `Ctrl+-` / `Ctrl+0` | Everything bigger / smaller / back to normal |\n\nPlugins can add their own shortcuts. **Settings → Hotkeys** lists them, and you can change a plugin's shortcut there; Notible's own shortcuts are fixed."
    }
   ],
   "helpPageId": "commands-and-shortcuts"
@@ -30,33 +30,33 @@
   "title": "Organising your work",
   "source": "core",
   "state": "enabled",
-  "summary": "Notible has three kinds of containers. They can all hold notes and other items, but each is built for something different.",
+  "summary": "Folders, projects and workspaces are the three kinds of places made to hold other items, each built for something different. A note can hold items too, but it adds none of the organising described below.",
   "keywords": "folder project workspace dashboard container tree move order structure",
   "sections": [
    {
     "heading": "Organising your work",
     "slug": "",
-    "text": "Notible has three kinds of containers. They can all hold notes and other items, but each is built for something different.\n\n![A folder, and a workspace holding projects, in the sidebar](help/containers-tree.webp)"
+    "text": "Folders, projects and workspaces are the three kinds of places made to hold other items, each built for something different. A note can hold items too, but it adds none of the organising described below.\n\n![A folder, and a workspace holding projects, in the sidebar](help/containers-tree.webp)"
    },
    {
     "heading": "Folders",
     "slug": "folders",
-    "text": "A folder is a general-purpose container. It imposes no structure: put notes, tasks, whiteboards or other folders in it, in any mix. Use a folder when you just want to keep things together."
+    "text": "A folder keeps things together and imposes no structure: put notes, tasks, whiteboards or other folders in it, in any mix. Use a folder when you just want to keep things together."
    },
    {
     "heading": "Projects",
     "slug": "projects",
-    "text": "A project is built for managing work. It keeps the information layer — your notes — separate from the data you collect: tasks, issues and the views over them, such as a board, a table or a calendar.\n\nA project shows its data in tabs. Choose which tabs it has under **Modules** at the right of the tab strip; turning a tab off hides it, and the data stays.\n\n![A project's task board](help/project-board.webp)"
+    "text": "A project is built for managing work. It keeps reference notes separate from the work you track — tasks and issues — and shows that work in tabs such as a board, a table or a calendar.\n\nA project shows its data in tabs. Choose which tabs it has under **Modules** at the right of the tab strip; turning a tab off hides it, and the data stays.\n\n![A project's task board](help/project-board.webp)"
    },
    {
     "heading": "Workspaces",
     "slug": "workspaces",
-    "text": "A workspace is a container and also a dashboard. It lets you manage several other spaces, such as projects, from one place: an overview of their progress, a table across all of them, and a shared whiteboard.\n\n![A workspace overview](help/workspace-overview.webp)"
+    "text": "A workspace holds things and is also a dashboard. It lets you oversee several projects from one place: an overview of their progress, a table across all of them, and a shared whiteboard.\n\n![A workspace overview](help/workspace-overview.webp)"
    },
    {
     "heading": "Which one should I use?",
     "slug": "which-one-should-i-use",
-    "text": "| | Use it for | What you get |\n|---|---|---|\n| Folder | Keeping related things together | A plain container, no rules |\n| Project | Managing one piece of work | Notes plus tasks, issues and views in tabs |\n| Workspace | Overseeing several projects | A dashboard across everything inside it |\n\nYou can nest them: a workspace can hold projects, and a project can hold folders."
+    "text": "| | Use it for | What you get |\n|---|---|---|\n| Folder | Keeping related things together | A plain place, no rules |\n| Project | Managing one piece of work | Notes plus tasks, issues and views in tabs |\n| Workspace | Overseeing several projects | A dashboard across everything inside it |\n\nYou can nest them: a workspace can hold projects, and a project can hold folders."
    },
    {
     "heading": "Moving and ordering",
@@ -71,23 +71,23 @@
   "title": "Finding things",
   "source": "core",
   "state": "enabled",
-  "summary": "Click the magnifier next to **+**, or press **Alt+Space**, and type. Results come in groups:",
+  "summary": "Click the magnifier next to **+**, or press `Ctrl+K` (or `Alt+Space`), and type. Every word you type must appear in what is found, in any order; part of a word is enough. Results come in groups:",
   "keywords": "search find filter tag date kind anywhere results settings help",
   "sections": [
    {
     "heading": "Search",
     "slug": "search",
-    "text": "Click the magnifier next to **+**, or press **Alt+Space**, and type. Results come in groups:\n\n- **Settings** — the settings screen that matches, one click away;\n- **Help** — the page and heading of this Help that matches;\n- **Notes** — every item whose title or text matches."
+    "text": "Click the magnifier next to **+**, or press `Ctrl+K` (or `Alt+Space`), and type. Every word you type must appear in what is found, in any order; part of a word is enough. Results come in groups:\n\n- **Notes** (or **Results**, when tasks and other kinds are among them) — what matches in your workspace, with the folder or project it is in and the words around the match;\n- **Settings** — the settings screen that matches, one click away;\n- **Help** — the page and heading of this Help that matches."
    },
    {
     "heading": "Filters",
     "slug": "filters",
-    "text": "Under the search box, narrow the notes down by:\n\n- **Kind** — only tasks, only notes, and so on;\n- **Anywhere** — only inside one workspace, folder or project;\n- **Tag** — only items with a given tag;\n- **Dates** — only items changed between two dates.\n\n**Clear filters** resets them."
+    "text": "Click the **Filters** button at the end of the search box to narrow the results down by:\n\n- **Kind** — only tasks, only notes, and so on;\n- **Anywhere** — only inside one workspace, folder or project;\n- **Tag** — only items with a given tag;\n- **Dates** — only items changed between two dates.\n\n**Clear filters** resets them."
    },
    {
     "heading": "Backlinks",
     "slug": "backlinks",
-    "text": "At the bottom of a note, **Backlinks** lists every note that links to it with `[[its title]]`. See [Search and backlinks](help:plugin-search)."
+    "text": "At the bottom of a note, **Backlinks** lists every note that links to it with `[[its title]]`, while **Backlinks and document stats** is on in Settings → Editor. See [Search and backlinks](help:plugin-search)."
    }
   ],
   "helpPageId": "finding-things"
@@ -108,22 +108,22 @@
    {
     "heading": "Your first note",
     "slug": "your-first-note",
-    "text": "Press **+** at the top of the sidebar and choose **New note**, or press **Ctrl+N**. Type a title, then write underneath it. Notible saves as you type; there is no Save button."
+    "text": "Press **+** at the top of the sidebar and choose **New note**, or press `Ctrl+N`. Type a title, then write underneath it. Notible saves as you type; there is no Save button."
    },
    {
     "heading": "The + menu",
     "slug": "the-menu",
-    "text": "**+** creates everything that lives in your sidebar: notes, folders, projects, workspaces, whiteboards, tasks and issues. Each item in the menu says in one line what it is for. Folders, projects and workspaces are containers — each is meant for something different, explained in [Organising your work](help:containers).\n\n![The + menu](help/plus-menu.webp)"
+    "text": "**+** creates everything that lives in your sidebar: notes, folders, projects, workspaces, whiteboards, tasks and issues. Each item in the menu says in one line what it is for. Folders, projects and workspaces hold other items — each is meant for something different, explained in [Organising your work](help:containers).\n\n![The + menu](help/plus-menu.webp)"
    },
    {
     "heading": "The / menu",
     "slug": "the-menu-2",
-    "text": "Inside a note, type **/** to open a menu of blocks: headings, bullet and numbered lists, checklists, quotes, code, columns, dividers and diagrams. Keep typing to filter the list, then press Enter.\n\n![Adding a checklist from the / menu](help/slash-menu.webm)\n\nSome blocks come from plugins, and appear only while that plugin is on."
+    "text": "Inside a note, type `/` to open a menu of blocks: headings, bullet and numbered lists, checklists, quotes, code, columns, dividers and diagrams. Keep typing to filter the list, then press Enter.\n\n![Adding a checklist from the / menu](help/slash-menu.webm)\n\nSome blocks come from plugins, and appear only while that plugin is on."
    },
    {
     "heading": "Where things are",
     "slug": "where-things-are",
-    "text": "- **The sidebar** on the left is your tree of notes and containers, under the heading **All notes**.\n- **Search** is the magnifier next to **+** (or **Alt+Space**). It finds notes, settings and pages of this Help.\n- **Help** — what you are reading — is at the bottom of the sidebar, or press **F1** anywhere.\n- **Settings** is at the bottom of the sidebar: appearance, language, shortcuts, plugins, backups and updates.\n\n![Search finds pages of this Help too](help/help-search.webp)"
+    "text": "- **The sidebar** on the left is your tree of notes, folders and projects, under the heading **All notes**. On a narrow window it waits behind the menu button at the top left.\n- **Search** is the magnifier next to **+** (or `Ctrl+K`). It finds notes, settings and pages of this Help.\n- **Help** — what you are reading — is at the bottom of the sidebar, or press `F1` anywhere.\n- **Settings** is at the bottom of the sidebar: appearance, languages, hotkeys, plugins, recovery and updates.\n\n![Search finds pages of this Help too](help/help-search.webp)"
    }
   ],
   "helpPageId": "getting-started"
@@ -206,7 +206,7 @@
    {
     "heading": "Move",
     "slug": "move",
-    "text": "Drag a row in the sidebar onto another row to put it inside; drop it near the top edge of a row to place it above instead. Or use **Move to…** (above an open item, or in a row's right-click menu) and pick where it goes. You can move into folders, projects and notes, but never into the item itself or something inside it.\n\nRight-clicking a row offers the rest: add something inside it, **Rename** (also **F2**, or double-click the row), **Duplicate**, **Version history**, **Open on start** so it opens whenever Notible starts, and delete it. Exports and printing are under **Export and print**."
+    "text": "Drag a row in the sidebar onto another row to put it inside; drop it near the top edge of a row to place it above instead. Or use **Move to…** (above an open item, or in a row's right-click menu) and pick where it goes. You can move into folders, projects and notes, but never into the item itself or something inside it.\n\nRight-clicking a row offers the rest: add something inside it, **Rename** (also `F2`, or double-click the row), **Duplicate**, **Version history**, **Open on start** so it opens whenever Notible starts, and delete it. Exports and printing are under **Export and print**."
    },
    {
     "heading": "Export",
@@ -243,7 +243,7 @@
    {
     "heading": "Automations",
     "slug": "",
-    "text": "Adds an **Automations** tab to projects: rules of the form \"when this happens, do that\". A trigger — an item is created, a property changes, a date is reached, or a schedule — runs actions such as setting a field or sending a notification.\n\nEach rule reads as a sentence, can be previewed and run by hand, and every run is written to an execution log. Rules run on your computer only; nothing is sent anywhere.\n\n**Off by default.** Needs [Tasks, Issues and Projects](help:plugin-work-models).\n\n[Open Settings → Plugins](settings:plugins)"
+    "text": "Adds an **Automations** tab to projects: rules of the form \"when this happens, do that\". A trigger — an item is created, a property changes, a date is reached, or a schedule — runs actions such as setting a field or sending a notification.\n\nTo start, open a project's **Automations** tab and create a rule. Each rule reads as a sentence, can be previewed and run by hand, and every run is written to an execution log. Rules run on your computer only; nothing is sent anywhere.\n\n**Off by default.** Needs [Tasks, Issues and Projects](help:plugin-work-models).\n\n[Open Settings → Plugins](settings:plugins)"
    }
   ],
   "helpPageId": "plugin-automations"
@@ -277,7 +277,7 @@
    {
     "heading": "Editor extensions",
     "slug": "",
-    "text": "Adds richer blocks to notes: code blocks with syntax highlighting, and **Mermaid diagrams** — flowcharts, sequence diagrams, Gantt charts and more, drawn from text.\n\nTo add a diagram, type **/** in a note and pick **Mermaid diagram**. A drawn diagram hides its code; to change it, click the **mermaid · edit** bar above it, or right-click it and choose **Edit code**. The full diagram syntax is on [mermaid.js.org](https://mermaid.js.org).\n\nHover a drawn diagram for its buttons: **Expand** opens it full screen (scroll to zoom, drag to move, Esc to close), **Copy image** copies it as a picture you can paste into mail or a document, and **SVG** / **PNG** save it to a file.\n\n**Changing how a diagram looks.** Settings go at the very top of the diagram's code, between two `---` lines, and travel with the note to every device:\n\n```\n---\nconfig:\n  theme: forest\n  look: handDrawn\n  layout: elk\n---\nflowchart TB\n  A --> B\n```\n\n`theme` can be `default`, `neutral`, `dark`, `forest` or `base`. `look: handDrawn` gives a sketch style. `layout: elk` switches to a second layout engine that often arranges bigger diagrams more neatly. Every option is listed in [Mermaid's configuration docs](https://mermaid.js.org/config/schema-docs/config.html).\n\n**On by default.**\n\n[Open Settings → Plugins](settings:plugins)"
+    "text": "Adds richer blocks to notes: code blocks with syntax highlighting, and **Mermaid diagrams** — flowcharts, sequence diagrams, Gantt charts and more, drawn from text.\n\nTo add a diagram, type `/` in a note and pick **Mermaid diagram**. A drawn diagram hides its code; to change it, click the **mermaid · edit** bar above it, or right-click it and choose **Edit code**. The full diagram syntax is on [mermaid.js.org](https://mermaid.js.org).\n\nHover a drawn diagram for its buttons: **Expand** opens it full screen (scroll to zoom, drag to move, Esc to close), **Copy image** copies it as a picture you can paste into mail or a document, and **SVG** / **PNG** save it to a file.\n\n**Changing how a diagram looks.** Settings go at the very top of the diagram's code, between two `---` lines, and travel with the note to every device:\n\n```\n---\nconfig:\n  theme: forest\n  look: handDrawn\n  layout: elk\n---\nflowchart TB\n  A --> B\n```\n\n`theme` can be `default`, `neutral`, `dark`, `forest` or `base`. `look: handDrawn` gives a sketch style. `layout: elk` switches to a second layout engine that often arranges bigger diagrams more neatly. Every option is listed in [Mermaid's configuration docs](https://mermaid.js.org/config/schema-docs/config.html).\n\n**On by default.**\n\n[Open Settings → Plugins](settings:plugins)"
    }
   ],
   "helpPageId": "plugin-editor-extensions"
@@ -311,7 +311,7 @@
    {
     "heading": "Import and export",
     "slug": "",
-    "text": "Exports a single note or project — with everything inside it — as one file, and imports such a file back. Use it to move one piece of work to another workspace or hand it to someone, without sharing your whole workspace.\n\nOnce it is on, pick what to export in Settings → Plugins → **Import and export**. The same export is also in every row's right-click menu, as **Export JSON (with children)**. Whole-workspace backups are a separate feature in Settings → Recovery; see [Move, export and delete](help:move-export-delete).\n\n**Off by default.**\n\n[Open Settings → Plugins](settings:plugins)"
+    "text": "Exports a single note or project — with everything inside it — as one file, and imports such a file back. Use it to move one piece of work to another workspace or hand it to someone, without sharing your whole workspace.\n\nNotible always has **Export JSON (with children)** in a row's right-click menu under **Export and print**, and **Import here…** in the right-click menu of a folder, project or workspace. Turning this plugin on adds the **Import and export** tool in Settings → Plugins, where you pick what to export. Whole-workspace backups are a separate feature in Settings → Recovery; see [Move, export and delete](help:move-export-delete).\n\n**Off by default.**\n\n[Open Settings → Plugins](settings:plugins)"
    }
   ],
   "helpPageId": "plugin-import-export"
@@ -333,13 +333,13 @@
   "source": "core",
   "pluginId": "notible.properties",
   "state": "enabled",
-  "summary": "Adds the **Properties** panel on the right of every item: status, priority, assignee, dates and any other field its type defines.",
+  "summary": "Adds the **Properties** panel on the right of notes, tasks and issues: status, priority, assignee, dates and any other field its kind defines. Projects, folders and workspaces don't have one.",
   "keywords": "properties fields custom property panel status priority assignee date plugin",
   "sections": [
    {
     "heading": "Properties",
     "slug": "",
-    "text": "Adds the **Properties** panel on the right of every item: status, priority, assignee, dates and any other field its type defines.\n\nIt also lets you add a one-off property to a single item — text, a date, a link, a number or a checkbox — without changing its type. Give one meeting note a \"decision due\" date, and it stays on that note alone.\n\n**On by default.** Turning it off removes the whole side panel, custom properties included.\n\n[Open Settings → Plugins](settings:plugins)"
+    "text": "Adds the **Properties** panel on the right of notes, tasks and issues: status, priority, assignee, dates and any other field its kind defines. Projects, folders and workspaces don't have one.\n\nIt also lets you add a one-off property to a single item — text, a date, a link, a number or a checkbox — without changing its type. Give one meeting note a \"decision due\" date, and it stays on that note alone.\n\n**On by default.** Turning it off removes the whole side panel, custom properties included.\n\n[Open Settings → Plugins](settings:plugins)"
    }
   ],
   "helpPageId": "plugin-properties"
@@ -350,13 +350,13 @@
   "source": "core",
   "pluginId": "notible.queries",
   "state": "enabled",
-  "summary": "Lets a note ask a question instead of holding a copy. Type **/** and pick **Live list of matching objects**, then describe what you want — for example, open tasks due in the next week:",
+  "summary": "Lets a note ask a question instead of holding a copy. Type `/` and pick **Live list of matching items**, then describe what you want — for example, open tasks due within the next seven days (overdue ones included):",
   "keywords": "queries live list block filter tasks due status notible code block plugin",
   "sections": [
    {
     "heading": "Embedded queries",
     "slug": "",
-    "text": "Lets a note ask a question instead of holding a copy. Type **/** and pick **Live list of matching objects**, then describe what you want — for example, open tasks due in the next week:\n\n```\ntype: task\nstatus: open\ndue: <= +7d\n```\n\nThe note answers with whatever matches each time you open it. The rows are the real items: clicking one opens it. The block explains every option underneath itself.\n\n**Off by default.** The **/** menu offers this block only while the plugin is on.\n\n[Open Settings → Plugins](settings:plugins)"
+    "text": "Lets a note ask a question instead of holding a copy. Type `/` and pick **Live list of matching items**, then describe what you want — for example, open tasks due within the next seven days (overdue ones included):\n\n```\ntype: task\nstatus: open\ndue: <= +7d\n```\n\nThe note answers with whatever matches each time you open it. The rows are the real items: clicking one opens it. The block explains every option underneath itself.\n\n**Off by default.** The `/` menu offers this block only while the plugin is on.\n\n[Open Settings → Plugins](settings:plugins)"
    }
   ],
   "helpPageId": "plugin-queries"
@@ -367,13 +367,13 @@
   "source": "core",
   "pluginId": "notible.search",
   "state": "enabled",
-  "summary": "Adds the **Backlinks** list at the bottom of each note — every note that links to it — and the search support used across the app. See [Finding things](help:finding-things).",
+  "summary": "Adds the **Backlinks** list at the bottom of each note — every note that links to it — and the search support used across the app. Settings → Editor → **Backlinks and document stats** shows or hides the list. See [Finding things](help:finding-things).",
   "keywords": "search backlinks links activity find tag plugin",
   "sections": [
    {
     "heading": "Search and backlinks",
     "slug": "",
-    "text": "Adds the **Backlinks** list at the bottom of each note — every note that links to it — and the search support used across the app. See [Finding things](help:finding-things).\n\n**On by default.**\n\n[Open Settings → Plugins](settings:plugins)"
+    "text": "Adds the **Backlinks** list at the bottom of each note — every note that links to it — and the search support used across the app. Settings → Editor → **Backlinks and document stats** shows or hides the list. See [Finding things](help:finding-things).\n\n**On by default.**\n\n[Open Settings → Plugins](settings:plugins)"
    }
   ],
   "helpPageId": "plugin-search"
@@ -446,13 +446,13 @@
   "source": "core",
   "pluginId": "notible.work-models",
   "state": "enabled",
-  "summary": "Adds the work items themselves: **tasks**, **issues** and **projects**, and the links between them. It puts Project, Task and Issue into the **+** menu, and \"Create project / task / issue\" into the **/** menu.",
+  "summary": "Adds the work items themselves: **tasks**, **issues** and **projects**, and the links between them. It puts Project, Task and Issue into the **+** menu, and \"Create project / task / issue\" into the `/` menu.",
   "keywords": "tasks issues projects work models record status priority due plugin",
   "sections": [
    {
     "heading": "Tasks, Issues and Projects",
     "slug": "",
-    "text": "Adds the work items themselves: **tasks**, **issues** and **projects**, and the links between them. It puts Project, Task and Issue into the **+** menu, and \"Create project / task / issue\" into the **/** menu.\n\nMost other work plugins — Views, Planning, Automations — build on these, so this is the first one to have on if you want more than plain notes. See [Kinds of items](help:kinds-of-items).\n\n**On by default.**\n\n[Open Settings → Plugins](settings:plugins)"
+    "text": "Adds the work items themselves: **tasks**, **issues** and **projects**, and the links between them. It puts Project, Task and Issue into the **+** menu, and \"Create project / task / issue\" into the `/` menu.\n\nMost other work plugins — Views, Planning, Automations — build on these, so this is the first one to have on if you want more than plain notes. See [Kinds of items](help:kinds-of-items).\n\n**On by default.**\n\n[Open Settings → Plugins](settings:plugins)"
    }
   ],
   "helpPageId": "plugin-work-models"
@@ -509,7 +509,7 @@
    {
     "heading": "Import and export CSV",
     "slug": "import-and-export-csv",
-    "text": "**Export CSV** saves the items in the current view as a spreadsheet file. **Import CSV** creates items from one — each row becomes an item.\n\nViews come from [Views and Dashboards](help:plugin-views)."
+    "text": "Open **⋯** above the view. **Export CSV** saves the items in the current view as a spreadsheet file; **Import CSV** creates items from one, each row becoming an item.\n\nViews come from [Views and Dashboards](help:plugin-views)."
    }
   ],
   "helpPageId": "properties-and-views"
@@ -519,18 +519,18 @@
   "title": "Settings",
   "source": "core",
   "state": "enabled",
-  "summary": "Open Settings at the bottom of the sidebar, or press **Ctrl+,**. Search also finds individual settings by name.",
+  "summary": "Open Settings at the bottom of the sidebar, or press `Ctrl+,`. Search also finds individual settings by name.",
   "keywords": "settings appearance theme dark light language density editor hotkeys plugins recovery updates about",
   "sections": [
    {
     "heading": "Settings",
     "slug": "",
-    "text": "Open Settings at the bottom of the sidebar, or press **Ctrl+,**. Search also finds individual settings by name."
+    "text": "Open Settings at the bottom of the sidebar, or press `Ctrl+,`. Search also finds individual settings by name."
    },
    {
     "heading": "Appearance",
     "slug": "appearance",
-    "text": "Light (Daylight), dark (Midnight) or **Follow system**, which matches what Windows is set to. Density: **Compact** fits more rows on screen in the sidebar, the editor and Settings. The interface language is chosen under Languages."
+    "text": "Light (Daylight), dark (Midnight) or **Follow system**, which matches what Windows is set to. **Interface size** makes everything bigger or smaller on this computer (also `Ctrl+=`, `Ctrl+-` and `Ctrl+0`). **Notification sound** plays a soft sound when a reminder or a plugin notification shows inside Notible; it is off (None) until you pick one, and Windows notifications keep their own sound. Density: **Compact** fits more rows on screen in the sidebar, the editor and Settings. The interface language is chosen under Languages."
    },
    {
     "heading": "Languages",
@@ -550,7 +550,7 @@
    {
     "heading": "Hotkeys",
     "slug": "hotkeys",
-    "text": "Every keyboard shortcut, including the ones plugins add. Change one by recording a new key."
+    "text": "The keyboard shortcuts. A plugin's shortcut can be changed by recording a new key; Notible's own shortcuts are listed for reference and cannot be changed. Shortcuts for writing (undo, footnotes, links, Tab) are in [Writing notes](help:writing-notes)."
    },
    {
     "heading": "Plugins",
@@ -586,12 +586,12 @@
    {
     "heading": "Blocks from the / menu",
     "slug": "blocks-from-the-menu",
-    "text": "Type **/** in a note to insert a block:\n\n| Block | What it is |\n|---|---|\n| Heading 1, 2, 3 | Section titles |\n| Bullet list, Numbered list | Lists; Enter on an empty item ends the list |\n| Task list | A checklist — click the box to tick an item |\n| Quote | A quoted passage; Enter continues below it, Shift+Enter adds a line inside it |\n| Code block | Code or any text kept exactly as typed |\n| Columns | A two-column block |\n| Divider | A horizontal line |"
+    "text": "Type `/` in a note to insert a block:\n\n| Block | What it is |\n|---|---|\n| Heading 1, 2, 3 | Section titles |\n| Bullet list, Numbered list | Lists; `Enter` on an empty item ends the list |\n| Task list | A checklist — click the box to tick an item |\n| Quote | A quoted passage; `Enter` continues below it, `Shift+Enter` adds a line inside it |\n| Code block | Code or any text kept exactly as typed |\n| Columns | A two-column block |\n| Divider | A horizontal line |\n| Table | A small table |\n| Link | A link to a web page |\n| Image | A picture from a file |\n\nA code block's top bar has a **Format** button: it sorts lines, removes duplicate lines, trims spaces, changes the case, and in a `json` block pretty prints or minifies. Right-clicking the block offers the same tools."
    },
    {
     "heading": "Typing a block",
     "slug": "typing-a-block",
-    "text": "You can also start a block by typing its mark at the start of any line, followed by a space: `#`, `##` or `###` for a heading, `>` for a quote, `-` for a bullet, `1.` for a numbered list, and `- [ ]` for a checklist item. The line changes as soon as you press the space.\n\nPress **Enter** in a note's title to start writing underneath it.\n\nPlugins add more blocks, such as Mermaid diagrams ([Editor extensions](help:plugin-editor-extensions)) or live lists ([Embedded queries](help:plugin-queries))."
+    "text": "You can also start a block by typing its mark at the start of any line, followed by a space: `#`, `##` or `###` for a heading, `>` for a quote, `-` for a bullet, `1.` for a numbered list, and `- [ ]` for a checklist item. The line changes as soon as you press the space.\n\nPress `Enter` in a note's title to start writing underneath it.\n\nThe menu also creates a whiteboard, project, task or issue without leaving the keyboard. Plugins add more blocks, such as Mermaid diagrams ([Editor extensions](help:plugin-editor-extensions)) or live lists ([Embedded queries](help:plugin-queries))."
    },
    {
     "heading": "Bold, italic and highlights",
@@ -601,22 +601,22 @@
    {
     "heading": "Links between notes",
     "slug": "links-between-notes",
-    "text": "Type **[[** and start typing a note's title, then pick it from the list. The link shows the note's title; **Ctrl+click** opens it, and a plain click puts the cursor in it so you can change it. **Alt+←** takes you back to the note you came from. Rename a note and every link to it shows the new title. Every note shows, at the bottom, the other notes that link to it — its **backlinks**."
+    "text": "Type `[[` and start typing a note's title, then pick it from the list. The link shows the note's title; `Ctrl+click` opens it, and a plain click puts the cursor in it so you can change it. `Alt+←` takes you back to the note you came from. Rename a note and every link to it shows the new title. The bottom of a note lists the other notes that link to it — its **backlinks** — while **Backlinks and document stats** is on in Settings → Editor."
    },
    {
     "heading": "The Tab key",
     "slug": "the-tab-key",
-    "text": "In a note, **Tab** adds a gap in text, indents in a code block (**Shift+Tab** takes it back; with several lines selected, all of them move), and jumps to the next cell in a table. To leave the note with the keyboard, press **Esc** and then **Tab**."
+    "text": "In a note, `Tab` adds a gap in text, indents in a code block (`Shift+Tab` takes it back; with several lines selected, all of them move), and jumps to the next cell in a table. To leave the note with the keyboard, press `Esc` and then `Tab`."
    },
    {
     "heading": "Links to web pages",
     "slug": "links-to-web-pages",
-    "text": "Select some text and paste a web address: the text becomes a link. Pasting an address with nothing selected gives a link too, and text copied from a web page keeps its links. You can also type one yourself: `[text](https://address)`.\n\nA link shows only its text with a small arrow. Put the cursor in it to see and change the address. **Ctrl+click** opens it in your browser; a plain click just places the cursor, so the text is easy to edit."
+    "text": "Select some text and paste a web address: the text becomes a link. Pasting an address with nothing selected gives a link too, and text copied from a web page keeps its links. You can also type one yourself: `[text](https://address)`.\n\nA link shows only its text with a small arrow. Put the cursor in it to see and change the address. `Ctrl+click` opens it in your browser; a plain click just places the cursor, so the text is easy to edit."
    },
    {
     "heading": "Footnotes",
     "slug": "footnotes",
-    "text": "Press **Ctrl+Alt+F** to add a numbered footnote at the cursor. Its text goes at the end of the note. Ctrl+click a footnote number to jump between the mark and its text."
+    "text": "Press `Ctrl+Alt+F` to add a numbered footnote at the cursor. Its text goes at the end of the note. Ctrl+click a footnote number to jump between the mark and its text."
    },
    {
     "heading": "Images",
@@ -626,7 +626,7 @@
    {
     "heading": "Undo",
     "slug": "undo",
-    "text": "**Ctrl+Z** undoes, **Ctrl+Y** redoes."
+    "text": "`Ctrl+Z` undoes, `Ctrl+Y` redoes."
    }
   ],
   "helpPageId": "writing-notes"
@@ -697,7 +697,7 @@
   "source": "plugin",
   "pluginId": "notible.properties",
   "state": "enabled",
-  "summary": "Adds the **Properties** panel on the right of every item: status, priority, assignee, dates and any other field its type defines.",
+  "summary": "Adds the **Properties** panel on the right of notes, tasks and issues: status, priority, assignee, dates and any other field its kind defines. Projects, folders and workspaces don't have one.",
   "keywords": "",
   "sections": []
  },
@@ -707,7 +707,7 @@
   "source": "plugin",
   "pluginId": "notible.queries",
   "state": "enabled",
-  "summary": "Lets a note ask a question instead of holding a copy. Type **/** and pick **Live list of matching objects**, then describe what you want — for example, open tasks due in the next week:",
+  "summary": "Lets a note ask a question instead of holding a copy. Type `/` and pick **Live list of matching items**, then describe what you want — for example, open tasks due within the next seven days (overdue ones included):",
   "keywords": "",
   "sections": []
  },
@@ -717,7 +717,7 @@
   "source": "plugin",
   "pluginId": "notible.search",
   "state": "enabled",
-  "summary": "Adds the **Backlinks** list at the bottom of each note — every note that links to it — and the search support used across the app. See [Finding things](help:finding-things).",
+  "summary": "Adds the **Backlinks** list at the bottom of each note — every note that links to it — and the search support used across the app. Settings → Editor → **Backlinks and document stats** shows or hides the list. See [Finding things](help:finding-things).",
   "keywords": "",
   "sections": []
  },
@@ -767,7 +767,7 @@
   "source": "plugin",
   "pluginId": "notible.work-models",
   "state": "enabled",
-  "summary": "Adds the work items themselves: **tasks**, **issues** and **projects**, and the links between them. It puts Project, Task and Issue into the **+** menu, and \"Create project / task / issue\" into the **/** menu.",
+  "summary": "Adds the work items themselves: **tasks**, **issues** and **projects**, and the links between them. It puts Project, Task and Issue into the **+** menu, and \"Create project / task / issue\" into the `/` menu.",
   "keywords": "",
   "sections": []
  },
