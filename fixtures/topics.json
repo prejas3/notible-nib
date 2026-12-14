@@ -221,12 +221,12 @@
    {
     "heading": "Delete and restore",
     "slug": "delete-and-restore",
-    "text": "The trash button above an item — or **Delete** in its right-click menu — moves it to the trash. Deleting a container moves everything inside it too.\n\nNothing is gone yet. Right after deleting, press **Undo** in the message at the top right. Later, open **Settings → Recovery → Trash**: **Restore** brings an item back where it was, **Delete forever** removes it for good, and **Empty trash** removes everything in the trash."
+    "text": "The trash button above an item — or **Delete** in its right-click menu — moves it to the trash. Deleting a container moves everything inside it too.\n\nNothing is gone yet. Right after deleting, press **Undo** in the message at the top right. Later, open **Settings → Backups and recovery → Trash**: **Restore** brings an item back where it was, **Delete forever** removes it for good, and **Empty trash** removes everything in the trash."
    },
    {
     "heading": "Backups",
     "slug": "backups",
-    "text": "Notible backs up your workspace when it starts, and keeps a set number of backups. Make one by hand, restore one, or change how many are kept in **Settings → Recovery**."
+    "text": "Notible backs up your workspace when it starts, and keeps a set number of backups. Make one by hand, restore one, or change how many are kept in **Settings → Backups and recovery**."
    }
   ],
   "helpPageId": "move-export-delete"
@@ -260,7 +260,7 @@
    {
     "heading": "Calendar integrations",
     "slug": "",
-    "text": "Connects a project's **Calendar** tab to Google or Outlook, so its dated work shows next to your meetings. Sign in and pick calendars under **Connections** in that tab; events from those calendars are read-only.\n\nIt also turns the reminder set on a local calendar event into a notification when it comes due.\n\n**Off by default.** The Calendar tab itself comes with [Planning](help:plugin-planning). Reading your calendars also needs **Let plugins read your calendars** in Settings → Files & links.\n\n[Open Settings → Plugins](settings:plugins)"
+    "text": "Connects a project's **Calendar** tab to Google or Outlook, so its dated work shows next to your meetings. Sign in and pick calendars under **Connections** in that tab; events from those calendars are read-only.\n\nIt also turns the reminder set on a local calendar event into a notification when it comes due.\n\n**Off by default.** The Calendar tab itself comes with [Planning](help:plugin-planning). Reading your calendars also needs **Let plugins read your calendars** in Settings → Plugins → Access.\n\n[Open Settings → Plugins](settings:plugins)"
    }
   ],
   "helpPageId": "plugin-calendar"
@@ -311,7 +311,7 @@
    {
     "heading": "Import and export",
     "slug": "",
-    "text": "Exports a single note or project — with everything inside it — as one file, and imports such a file back. Use it to move one piece of work to another workspace or hand it to someone, without sharing your whole workspace.\n\nNotible always has **Export JSON (with children)** in a row's right-click menu under **Export and print**, and **Import here…** in the right-click menu of a folder, project or workspace. Turning this plugin on adds the **Import and export** tool in Settings → Plugins, where you pick what to export. Whole-workspace backups are a separate feature in Settings → Recovery; see [Move, export and delete](help:move-export-delete).\n\n**Off by default.**\n\n[Open Settings → Plugins](settings:plugins)"
+    "text": "Exports a single note or project — with everything inside it — as one file, and imports such a file back. Use it to move one piece of work to another workspace or hand it to someone, without sharing your whole workspace.\n\nNotible always has **Export JSON (with children)** in a row's right-click menu under **Export and print**, and **Import here…** in the right-click menu of a folder, project or workspace. Turning this plugin on adds the **Import and export** tool in Settings → Plugins, where you pick what to export. Whole-workspace backups are a separate feature in Settings → Backups and recovery; see [Move, export and delete](help:move-export-delete).\n\n**Off by default.**\n\n[Open Settings → Plugins](settings:plugins)"
    }
   ],
   "helpPageId": "plugin-import-export"

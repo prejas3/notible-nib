@@ -1,5 +1,6 @@
 {
   "strings": {
+    "A small helper in the corner. Ask how Notible works; answers come only from the Help and plugins in your version, offline.": "Pomocnik w rogu okna. Zapytaj, jak działa Notible. Odpowiedzi pochodzą wyłącznie z Pomocy i wtyczek w Twojej wersji aplikacji. Połączenie z internetem jest zbędne.",
     "Community plugin": "Wtyczka społeczności",
     "Nib isn't the corner helper. Choose it in Settings → Plugins → Corner helper.": "Nib nie jest pomocnikiem w rogu. Wybierz go w Ustawienia → Wtyczki → Pomocnik w rogu.",
     "One moment, then try again.": "Chwila, potem spróbuj ponownie.",

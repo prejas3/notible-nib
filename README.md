@@ -9,7 +9,7 @@ of plugins that are turned on. If a feature belongs to a built-in plugin that is
 it tells you and offers **Turn on**. If it has nothing, it says so. It works offline;
 questions are not saved or sent anywhere.
 
-Needs Notible 0.92.2 or newer (plugin API 1.22). Pick it in **Settings → Plugins →
+Needs Notible 1.1.0 or newer (plugin API 1.22). Pick it in **Settings → Plugins →
 Corner helper**.
 
 ## Files

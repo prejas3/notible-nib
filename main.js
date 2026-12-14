@@ -240,6 +240,10 @@ const GREETING = /^(hi|hello|hey|help|what can you do|who are you|czesc|hej|wita
 const WHICH_PLUGINS = /\b(which|what) plugins?\b|\bjakie (wtyczki|pluginy)\b|\bplugins? (are )?(on|installed)\b/u;
 const THANKS = /^(thanks|thank you|thx|dzieki|dziekuje)\b/u;
 
+function documentMode(doc) {
+  return doc.state === "enabled" ? "answer" : doc.state === "failed" ? "failed" : "off";
+}
+
 /**
  * Answer a question. Returns data only; the UI turns it into DOM.
  * modes: answer | off | failed | related | dontknow | greeting | plugins | thanks
@@ -268,7 +272,7 @@ export function ask(index, question) {
   const also = (feature) => all.results.filter((result) => result.doc.feature !== feature && result.doc.state === "enabled"
     && result.confidence >= (result.doc.kind === "plugin" ? THRESHOLDS.confidence : THRESHOLDS.related)).slice(0, 2).map((result) => result.doc);
   if (passes(first, second)) {
-    const mode = first.doc.state === "enabled" ? "answer" : first.doc.state === "failed" ? "failed" : "off";
+    const mode = documentMode(first.doc);
     return { mode, polish, doc: first.doc, confidence: first.confidence, also: mode === "answer" ? also(first.doc.feature) : [] };
   }
   const [top, next] = all.results;
@@ -493,7 +497,7 @@ export default {
   manifest: {
     id: "notible.nib",
     name: "Nib",
-    version: "0.2.4",
+    version: "0.2.5",
     apiVersion: "1.22",
     permissions: ["workspace.ui"],
   },
@@ -651,7 +655,7 @@ export default {
             body.push(node("p", "", t("I'm not sure. These might help:")));
             for (const doc of result.related) {
               const label = doc.kind === "plugin" ? `${t("Community plugin guide")} · ${displayName({ pluginId: doc.pluginId, title: doc.title })}` : doc.heading ? `${doc.title} › ${doc.heading}` : doc.title;
-              body.push(action(label, () => askNow(doc.heading || doc.title), "nib-link"));
+              body.push(action(label, () => askNow(doc.heading || doc.title, doc), "nib-link"));
             }
             return body;
           }
@@ -686,12 +690,12 @@ export default {
           body.push(actions);
           if (result.also?.length) {
             body.push(node("p", "nib-meta", t("Also:")));
-            for (const other of result.also) body.push(action(other.heading ? `${other.title} › ${other.heading}` : other.title, () => askNow(other.heading || other.title), "nib-link"));
+            for (const other of result.also) body.push(action(other.heading ? `${other.title} › ${other.heading}` : other.title, () => askNow(other.heading || other.title, other), "nib-link"));
           }
           return body;
         }
 
-        function askNow(question) {
+        function askNow(question, selected) {
           const text = String(question).trim().slice(0, LIMITS.question);
           if (!text) return;
           state.history = [text, ...state.history.filter((entry) => entry !== text)].slice(0, 5);
@@ -703,7 +707,8 @@ export default {
           const hadFocus = root.contains(document.activeElement);
           window.setTimeout(() => {
             thinking = false;
-            const result = ask(index(), text);
+            // Different Help pages can share a heading. A click already identifies the section.
+            const result = selected ? { mode: documentMode(selected), doc: selected } : ask(index(), text);
             result.question = text;
             state.last = result;
             render();
